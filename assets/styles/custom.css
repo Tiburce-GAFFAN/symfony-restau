@@ -1,0 +1,66 @@
+/* Styles pour la sidebar fixe */
+.deznav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    transition: all 0.2s ease;
+    overflow-y: auto;
+}
+
+/*!* Ajustement du contenu principal pour la sidebar fixe *!*/
+/*.content-body {*/
+/*    margin-left: 18.563rem; !* Largeur de la sidebar *!*/
+/*    margin-top: 5rem; !* Hauteur de la navbar *!*/
+/*    min-height: calc(100vh - 5rem);*/
+/*    padding: 1.5rem;*/
+/*    transition: all 0.2s ease;*/
+/*}*/
+
+/* Ajustement pour les écrans plus petits */
+@media (max-width: 1200px) {
+    .deznav {
+        width: 17rem;
+    }
+
+    .content-body {
+        margin-left: 17rem;
+    }
+}
+
+/* Ajustement pour les tablettes */
+@media (max-width: 991px) {
+    .deznav {
+        transform: translateX(-100%);
+        z-index: 9999;
+    }
+
+    .deznav.show {
+        transform: translateX(0);
+    }
+
+    .content-body {
+        margin-left: 0;
+    }
+
+    .nav-control {
+        display: block;
+    }
+}
+
+/* Style pour l'overlay sur mobile */
+.sidebar-overlay {
+    display: none;
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 9998;
+    opacity: 0;
+    transition: all 0.5s ease-in-out;
+}
+
+.sidebar-overlay.show {
+    display: block;
+    opacity: 1;
+}

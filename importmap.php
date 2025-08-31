@@ -25,4 +25,27 @@ return [
     '@hotwired/turbo' => [
         'version' => '7.3.0',
     ],
+    'jquery' => [
+        'version' => '3.7.1',
+    ],
+    'bootstrap' => [
+        'version' => '5.3.0',
+    ],
+    '@popperjs/core' => [
+        'version' => '2.11.8',
+    ],
+    'bootstrap/dist/css/bootstrap.min.css' => [
+        'version' => '5.3.0',
+        'type' => 'css',
+    ],
+    'moment' => [
+        'version' => '2.30.1',
+    ],
+    'perfect-scrollbar' => [
+        'version' => '1.5.5',
+    ],
+    'perfect-scrollbar/css/perfect-scrollbar.css' => [
+        'version' => '1.5.5',
+        'type' => 'css',
+    ],
 ];

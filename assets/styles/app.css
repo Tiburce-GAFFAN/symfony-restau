@@ -1,3 +1,11 @@
-body {
-    background-color: skyblue;
-}
+
+@import url(css/style.css);
+@import url(custom.css);
+@import url(../vendor/aos/css/aos.min.css);
+@import url(../vendor/animate/animate.min.css);
+@import url(../vendor/perfect-scrollbar/css/perfect-scrollbar.css);
+@import url(../vendor/metismenu/css/metisMenu.min.css);
+@import url(../vendor/bootstrap-select/dist/css/bootstrap-select.min.css);
+@import url(../vendor/jqvmap/css/jqvmap.min.css);
+@import url(../vendor/bootstrap-datepicker-master/css/bootstrap-datepicker.min.css);
+@import url(../vendor/chartist/css/chartist.min.css);
